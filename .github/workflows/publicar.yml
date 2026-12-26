@@ -1,7 +1,7 @@
 name: Publicar dados
 on:
-  # Ligar só depois de conferir os processos em segredo de justiça (segunda, 3h37 em Brasília, antes do site):
-  # schedule: [{ cron: "37 6 * * 1" }]
+  # segunda, 3h37 em Brasília, antes do site
+  schedule: [{ cron: "37 6 * * 1" }]
   workflow_dispatch:
     inputs: { tribunais: { description: "Só para teste: outras siglas" } }
 permissions: { contents: read, pages: write, id-token: write }
