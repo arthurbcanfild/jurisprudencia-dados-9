@@ -1,4 +1,4 @@
-# Dados do Ementário: TJPR, 2023 e 2024
+# Dados do Ementário: TJPR de 2023 e 2024 e TJBA de 2023
 
 Este repositório só publica os arquivos de dados da pesquisa de jurisprudência. O site e o código ficam em
 [projeto-jurisprudencia](https://github.com/arthurbcanfild/projeto-jurisprudencia).

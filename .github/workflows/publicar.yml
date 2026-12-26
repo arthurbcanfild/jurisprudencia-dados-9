@@ -9,4 +9,4 @@ concurrency: { group: publicar, cancel-in-progress: true }
 jobs:
   publicar:
     uses: arthurbcanfild/projeto-jurisprudencia/.github/workflows/publicar-dados.yml@main
-    with: { tribunais: "${{ inputs.tribunais || 'TJPR-2023 TJPR-2024' }}" }
+    with: { tribunais: "${{ inputs.tribunais || 'TJPR-2023 TJPR-2024 TJBA-2023' }}" }
